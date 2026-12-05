@@ -44,6 +44,9 @@ Capstone/
             ├── frontendclink/
             ├── backendclink/
             └── README.md
+└── Fase 3/
+   ├── Evidencias Grupales/
+   └── Evidencias Individuales/           
 ```
 
 Los documentos académicos incluyen planificación, backlog, historias de usuario, arquitectura, modelos de datos y evidencias de los sprints. Las carpetas de software contienen la implementación y sus pruebas.
