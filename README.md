@@ -6,7 +6,7 @@ Este repositorio contiene **los entregables académicos y el código fuente del 
 
 ## Estado del proyecto
 
-El proyecto se encuentra en la etapa final de la **Fase 2**, desarrollada bajo la metodología **Scrum**, con los principales módulos implementados e integrados, junto con sus respectivas pruebas y evidencias documentales, el detalle de las tareas en su backlog se puede ver en el siguiente enlace [Backlog CampusLink](https://github.com/users/Qvverty72/projects/3/views/1). Actualmente, el equipo está finalizando los últimos ajustes y se encuentra a la espera de retroalimentación para la **evaluación final de la fase 2 programada para el 16 de noviembre de 2026**, instancia que permitirá revisar los avances, validar los resultados obtenidos e identificar posibles mejoras antes de dar por concluida esta fase.
+El proyecto se encuentra en la **Fase 3**, desarrollada bajo la metodología **Scrum**, con los principales módulos implementados e integrados, junto con sus respectivas pruebas y evidencias documentales, el detalle de las tareas en su backlog se puede ver en el siguiente enlace [Backlog CampusLink](https://github.com/users/Qvverty72/projects/3/views/1). Actualmente, el equipo se encuentra preparando los últimos ajustes y la presentación de los resultados finales del proyecto, cuya presentación **final está programada para el lunes 7 de diciembre de 2026**, instancia en la que se expondrán los resultados obtenidos y se realizará la evaluación final del proyecto.
 
 | Módulo | Alcance presente en el código |
 | --- | --- |
@@ -73,4 +73,4 @@ Proyecto Capstone de Ingeniería en Informática, **Duoc UC — Sede Concepción
 - Carlos Soto
 - Juan Pablo Arriagada
 
-**Última actualización:** 13 de noviembre de 2026.
+**Última actualización:** 7 de diciembre de 2026.
